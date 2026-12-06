@@ -1,0 +1,6 @@
+CREATE TABLE reviews (
+  id TEXT PRIMARY KEY NOT NULL,
+  name TEXT NOT NULL,
+  rating INTEGER NOT NULL CHECK (rating BETWEEN 1 AND 5),
+  text TEXT NOT NULL
+);
